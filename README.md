@@ -33,4 +33,3 @@ npm run dev
 [nextjs]: https://nextjs.org/
 [starter-docs]: ./docs/README.md
 [live-demo]: https://coteroyalecourse.netlify.app/
-# parfum-royal_next
